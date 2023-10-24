@@ -12,4 +12,17 @@ The ModBus communication is realized using a simplified wrapper around [J2Mod](h
 ### CAN
 The CAN communication is realized using a simplified wrapper around [JavaCAN](https://github.com/pschichtel/JavaCAN). It is a platform dependent CAN interface written in Java but relies on native shared objects to wrap SocketCAN functionality for a lot of Unix based platforms, but NOT for the Windows platform. (See more in the "Building the application" section).
 
+## Supported architectures
 
+The following architectures are supported:
+* x86_32 
+* x86_64
+* armv6
+* armv7
+* armv7a
+* armv7l 
+* aarch64
+* riscv32
+* riscv64
+
+**NOTE:** There are restrictions using CAN on Windows as SocketCAN library is *NOT* available on Windows OS.
