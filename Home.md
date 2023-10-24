@@ -2,16 +2,8 @@
 (Use, monitor and control any battery brand with any inverter)
 
 1. [Introduction](https://github.com/ai-republic/bms-to-inverter/wiki/Introduction)
+2. [Supported protocols](https://github.com/ai-republic/bms-to-inverter/wiki/Supported-protocols)
 
-
-----------
-
-## Supported protocols:
-* UART / RS485
-* ModBus
-* CAN
-
-----------
 
 ## Currently implemented BMS:
 * Daly BMS (RS485 or CAN)
