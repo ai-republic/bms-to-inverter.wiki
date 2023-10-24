@@ -3,33 +3,8 @@
 
 1. [Introduction](https://github.com/ai-republic/bms-to-inverter/wiki/Introduction)
 2. [Supported protocols](https://github.com/ai-republic/bms-to-inverter/wiki/Supported-protocols)
+3. [Supported BMSes and Inverters](https://github.com/ai-republic/bms-to-inverter/wiki/Supported-BMSes-and-Inverters)
 
-
-## Currently implemented BMS:
-* Daly BMS (RS485 or CAN)
-
-## Currently implemented inverters:
-* SMA Sunny Island (CAN)
-* Growatt low voltage (12V/24V/48V) inverters (CAN)
-
-----------
-
-## Supported architectures
-
-The following architectures are supported:
-* x86_32 
-* x86_64
-* armv6
-* armv7
-* armv7a
-* armv7l 
-* aarch64
-* riscv32
-* riscv64
-
-**NOTE:** There are restrictions using CAN on Windows as SocketCAN library is *NOT* available on Windows OS.
-
-----------
 
 ## How to use
 The reference project [`bms-to-inverter-main`](https://github.com/ai-republic/bms-to-inverter/blob/main/bms-to-inverter-main) shows how to communicate with Daly BMS to a Sunny Island inverter. Please make sure you have the right ports/devices configured in [`config.properties`](https://github.com/ai-republic/bms-to-inverter/blob/main/bms-to-inverter-main/src/main/resources/config.properties).
