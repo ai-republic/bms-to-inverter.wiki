@@ -10,4 +10,4 @@
 * Deye inverters (CAN)*
 * SolArk inverters (CAN)*
 
-\* need testing on real hardware - testers welcome! - please contact me!
+\* need testing on real hardware - I'd be very grateful! Please contact me!
