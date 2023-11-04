@@ -16,4 +16,5 @@ This way _you_ control what gets send to the inverter.
 
 Any BMS or inverter can be supported in a very short time by just mapping the manufacturers protocol specification in an own implementation of the [`PortProcessor`](https://github.com/ai-republic/bms-to-inverter/blob/main/core-api/src/main/java/com/airepublic/bmstoinverter/core/PortProcessor.java).
 
-**NOTE:** If you would like me to add a BMS or inverter module just let me know! Growatt inverter tests are still outstanding. I would appreciate support to test the inverter bindings on the different inverters.
+**NOTE:** If you would like me to add a BMS or inverter module just let me know! 
+Some BMS and inverter tests are still outstanding. If you would like to support me to test the BMS and inverter bindings please drop me a line!
