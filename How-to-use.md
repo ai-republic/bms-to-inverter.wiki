@@ -7,37 +7,79 @@ In the `pom.xml` file of the [`bms-to-inverter-main`](https://github.com/ai-repu
 
 ```
 
-		<!--		choose BMS 		-->
+<!-- #################### !!!!!!!!	Choose BMS 	!!!!!!!! ###################### -->
+		
+		<!-- ####################  DALY(CAN) ################### -->
 		<dependency>
 			<groupId>com.ai-republic.bms-to-inverter</groupId>
 			<artifactId>bms-daly-can</artifactId>
 			<version>${project.version}</version>
 		</dependency>
 		
+		<!-- ####################  DALY (RS485)  ################### -->
 <!--		<dependency>-->
 <!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
 <!--			<artifactId>bms-daly-rs485</artifactId>-->
 <!--			<version>${project.version}</version>-->
 <!--		</dependency>-->
 
+		<!-- ####################  PYLONTECH (CAN)  ################### -->
+<!--		<dependency>-->
+<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
+<!--			<artifactId>bms-pylon-can</artifactId>-->
+<!--			<version>${project.version}</version>-->
+<!--		</dependency>-->
+
+		<!-- ####################  JK (CAN)  ################### -->
+<!--		<dependency>-->
+<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
+<!--			<artifactId>bms-jk-can</artifactId>-->
+<!--			<version>${project.version}</version>-->
+<!--		</dependency>-->
+
+		<!-- ####################  SEPLOS (CAN)  ################### -->
+<!--		<dependency>-->
+<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
+<!--			<artifactId>bms-seplos-can</artifactId>-->
+<!--			<version>${project.version}</version>-->
+<!--		</dependency>-->
 
 
-		<!--		choose inverter			-->
+<!-- #################### !!!!!!!!	Choose Inverter 	!!!!!!!! ###################### -->
+
+		<!-- ####################  SMA Sunny Island (CAN)  ################### -->
 		<dependency>
 			<groupId>com.ai-republic.bms-to-inverter</groupId>
 			<artifactId>inverter-sma-can</artifactId>
 			<version>${project.version}</version>
 		</dependency>
 		
+		<!-- ####################  GROWATT (CAN)  ################### -->
 <!--		<dependency>-->
 <!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
 <!--			<artifactId>inverter-growatt-can</artifactId>-->
 <!--			<version>${project.version}</version>-->
 <!--		</dependency>-->
 
+		<!-- ####################  DEYE (CAN)  ################### -->
+<!--		<dependency>-->
+<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
+<!--			<artifactId>inverter-deye-can</artifactId>-->
+<!--			<version>${project.version}</version>-->
+<!--		</dependency>-->
+
+		<!-- ####################  SOLARK (CAN)  ################### -->
+<!--		<dependency>-->
+<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
+<!--			<artifactId>inverter-solark-can</artifactId>-->
+<!--			<version>${project.version}</version>-->
+<!--		</dependency>-->
 
 
-		<!-- optionally add MQTT and/or email services -->
+
+<!-- #################### !!!!!!!!	Choose optional services 	!!!!!!!! ###################### -->
+
+		<!-- optionally add MQTT services -->
 		<dependency>
 			<groupId>com.ai-republic.bms-to-inverter</groupId>
 			<artifactId>service-mqtt-broker</artifactId>
@@ -49,13 +91,15 @@ In the `pom.xml` file of the [`bms-to-inverter-main`](https://github.com/ai-repu
 			<artifactId>service-mqtt-client</artifactId>
 			<version>${project.version}</version>
 		</dependency>
+
 		
 		<!-- optionally add Email service -->
 		<dependency>
 			<groupId>com.ai-republic.email</groupId>
 			<artifactId>email-javamail</artifactId>
-			<version>1.0.0</version>
+			<version>1.0.5</version>
 		</dependency>
+
 
 
 ```
