@@ -9,5 +9,5 @@
 * Growatt low voltage (12V/24V/48V) inverters (CAN)*
 * Deye inverters (CAN)*
 * SolArk inverters (CAN)*
-
+* any inverter speaking the PylonTech (CAN) protocol
 \* need testing on real hardware - I'd be very grateful! Please contact me!
