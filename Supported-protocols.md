@@ -1,9 +1,9 @@
 ## Supported protocols:
-* UART / RS485
+* RS485 / RS232 / UART
 * ModBus
 * CAN
 
-### UART / RS485
+### RS485 / RS232 / UART
 The serial communication is realized using a simplified wrapper around [jSerialComm](https://github.com/Fazecast/jSerialComm). It is a platform independent serial port interface purely written in Java so all platforms are supported.
 
 ### ModBus
