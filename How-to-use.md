@@ -135,7 +135,11 @@ mqtt.topic=energystorage
 
 #### *<ins>5. Building the application</ins>*
 
-Once your project is configured you can simply build it using the `~/bms-to-inverter/cleanrepo.sh` script.
+Once your project is configured you can simply build it using the script:
+
+```
+~/bms-to-inverter/cleanrepo.sh
+```
 
 #### *<ins>6. Start the application</ins>*
 
