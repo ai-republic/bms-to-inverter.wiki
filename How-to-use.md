@@ -9,88 +9,13 @@ init.sh
 ```
 This script will first install any prerequisites like Java JDK, Git and Maven.  Then it will create a folder structure in your home directory called `bms-to-inverter`, download the application source into `~/bms-to-inverter/src`, copy all configuration file templates to `~/bms-to-inverter/config`.
 
-#### *<ins>2. Choose your BMS and inverter with the appropriate protocol</ins>*
-In the `~/bms-to-inverter/config/pom.xml.mine` you'll need to choose which BMS, inverter and optional services to use. 
-For example: if you like to use the DALY BMS using RS485 you must uncomment the `dependency`-block for that BMS. Do the same for the inverter you want to use. If you just like to read BMS data only then choose the *Dummy Inverter*.
-In the end there must be only 1 BMS and 1 inverter dependency uncommented and any of the optional services. 
+#### *<ins>2. Choose your optional services like MQTT and Email notification</ins>*
+In the `~/bms-to-inverter/config/pom.xml.mine` you'll can choose optional services to use. 
+See the following section (comment out what you do not need):
+
 
 ```
-<!-- #################### !!!!!!!!	Choose BMS 	!!!!!!!! ###################### -->
-		
-		<!-- ####################  DALY(CAN) ################### -->
-		<dependency>
-			<groupId>com.ai-republic.bms-to-inverter</groupId>
-			<artifactId>bms-daly-can</artifactId>
-			<version>${project.version}</version>
-		</dependency>
-		
-		<!-- ####################  DALY (RS485)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>bms-daly-rs485</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-		<!-- ####################  PYLONTECH (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>bms-pylon-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-		<!-- ####################  JK (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>bms-jk-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-		<!-- ####################  SEPLOS (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>bms-seplos-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-
-<!-- #################### !!!!!!!!	Choose Inverter 	!!!!!!!! ###################### -->
-
-		<!-- ####################  Dummy Inverter  ################### -->
-		<dependency>
-			<groupId>com.ai-republic.bms-to-inverter</groupId>
-			<artifactId>inverter-dummy</artifactId>
-			<version>${project.version}</version>
-		</dependency>
-		
-		<!-- ####################  SMA Sunny Island (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>inverter-sma-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-		
-		<!-- ####################  GROWATT (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>inverter-growatt-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-		<!-- ####################  DEYE (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>inverter-deye-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-		<!-- ####################  SOLARK (CAN)  ################### -->
-<!--		<dependency>-->
-<!--			<groupId>com.ai-republic.bms-to-inverter</groupId>-->
-<!--			<artifactId>inverter-solark-can</artifactId>-->
-<!--			<version>${project.version}</version>-->
-<!--		</dependency>-->
-
-
+...
 
 <!-- #################### !!!!!!!!	Choose optional services 	!!!!!!!! ###################### -->
 
@@ -114,8 +39,7 @@ In the end there must be only 1 BMS and 1 inverter dependency uncommented and an
 			<artifactId>email-javamail</artifactId>
 			<version>1.0.5</version>
 		</dependency>
-	</dependencies>
-
+...
 
 ```
 
@@ -132,59 +56,50 @@ Check the `~/bms-to-inverter/config/config.properties.mine` in your config folde
 ###                  System specific settings                   ###
 ###################################################################
 
-# The number of battery packs (not cells) of the system
-numBatteryPacks=1
-
-
-###################################################################
-###                 Protocol specific settings                  ###
-###################################################################
-
-# RS485 properties
-RS485.baudrate=9600
-RS485.startFlag=165
-RS485.frameLength=13
-
-
-# ModBus properties
-ModBus.baudrate=9600
-
-
 ###################################################################
 ###                       BMS settings                          ###
 ###################################################################
 
-####  Simple single port configuration ####
-# BMS port protocol (CAN/RS485/ModBus)
-#bms.portProtocol=RS485
-bms.portProtocol=CAN
+####  Configuration per BMS ('x' is incremented per BMS) ####
+# bms.x.type - can be (DALY_CAN, DALY_RS485, JK_CAN, PYLON_CAN or SEPLOS_CAN 
+# bms.x.portLocator - is the locator/device to use to communicate to the BMS, eg. can0, /dev/ttyUSB0, com3, etc.  
+# bms.x.pollIntervall - is the interval to request BMS data (in seconds)
+# bms.x.delayAfterNoBytes - is the delay after receiving no data (in ms)
+bms.0.type=DALY_CAN
+bms.0.portLocator=can0
+bms.0.pollInterval=2
+bms.0.delayAfterNoBytes=200
 
-# The port name/device to use to communicate to the BMS  
-#bms.portLocator=com3
-#bms.portLocator=/dev/ttyS0
-bms.portLocator=can0
+#bms.1.type=DALY_CAN
+#bms.1.portLocator=can0
+#bms.1.pollInterval=2
+#bms.1.delayAfterNoBytes=200
 
-#### Or for multiple BMSes connected to multiple ports #### 
-#bms.0.portProtocol=CAN
-#bms.0.portLocator=can0
-#bms.1.portProtocol=CAN
-#bms.1.portLocator=can1
-#bms.2.portProtocol=CAN
-#bms.2.portLocator=can2
-#etc...
-
-# Interval to request BMS data (in seconds) 
-bms.pollInterval=2
+#bms.2.type=JK_CAN
+#bms.2.portLocator=can1
+#bms.2.pollInterval=2
+#bms.2.delayAfterNoBytes=200
+#
+#...
 
 
-##### Inverter port properties #####
+###################################################################
+###                    Inverter settings                        ###
+###################################################################
+
+# The inverter type can be NONE, DEYE_CAN, GROWATT_CAN, SMA_SI_CAN, SOLARK_CAN
+inverter.type=NONE
+
 # The port name/device to use to communicate to the  inverter  
 inverter.portLocator=can1
+
 # Interval to send data to the inverter (in seconds) 
 inverter.sendInterval=1
 
 
-##### Service properties #####
+###################################################################
+###                 Optional services settings                  ###
+###################################################################
 
 ### MQTT properties
 mqtt.locator=tcp://127.0.0.1:61616
@@ -225,6 +140,7 @@ Once your project is configured you can simply build it using the `~/bms-to-inve
 #### *<ins>6. Start the application</ins>*
 
 Now your application is ready to go! 
+
 If ever you change any configuration in `~/bms-to-inverter/config` you will need to call the `~/bms-to-inverter/cleanrepo.sh` script again.
 
 You can start the application:
