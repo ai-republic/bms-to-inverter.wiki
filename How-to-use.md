@@ -4,7 +4,7 @@
 Download the script [`init.sh`](https://github.com/ai-republic/bms-to-inverter/tree/main/scripts/init.sh) and run the commands:
 
 ```
-sudo chmod 777 init.sh
+chmod 777 init.sh
 init.sh
 ```
 This script will first install any prerequisites like Java JDK, Git and Maven.  Then it will create a folder structure in your home directory called `bms-to-inverter`, download the application source into `~/bms-to-inverter/src`, copy all configuration file templates to `~/bms-to-inverter/config`.
