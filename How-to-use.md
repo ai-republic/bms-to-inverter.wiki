@@ -1,163 +1,20 @@
 ## How to use
 
 #### *<ins>1. Initialize application and configuration files</ins>*
-Download the script [`init.sh`](https://github.com/ai-republic/bms-to-inverter/tree/main/scripts/init.sh) and run the commands:
+Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator-0.0.1-SNAPSHOT.jar) and run the commands:
 
 ```
-chmod 777 init.sh
-init.sh
+java -jar configurator-0.0.1-SNAPSHOT.jar
 ```
-This script will first install any prerequisites like Java JDK, Git and Maven.  Then it will create a folder structure in your home directory called `bms-to-inverter`, download the application source into `~/bms-to-inverter/src`, copy all configuration file templates to `~/bms-to-inverter/config`.
+This will start the configurator. You can do this on any platform that has a Java JDK 17+ installed. It does not necessarily need to be the destination platform where you will run the bms-to-inverter application.
 
-#### *<ins>2. Choose your optional services like MQTT and Email notification</ins>*
-In the `~/bms-to-inverter/config/pom.xml.mine` you'll can choose optional services to use. 
-See the following section (comment out what you do not need):
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/dc4f5326-23fb-49ac-b8ef-71929c634a4d)
 
+Please first select the installation folder for you application, e.g. `bms-to-inverter` by clicking the _Choose_ button.
+If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
 
-```
-...
+Next choose your OS platform of the destination device, e.g. `AARCH64 `for Raspberry Pi or `X86 32bit (Unix)` for a PC running Ubuntu.
 
-<!-- #################### !!!!!!!!	Choose optional services 	!!!!!!!! ###################### -->
-
-		<!-- optionally add MQTT services -->
-		<dependency>
-			<groupId>com.ai-republic.bms-to-inverter</groupId>
-			<artifactId>service-mqtt-broker</artifactId>
-			<version>${project.version}</version>
-		</dependency>
-
-		<dependency>
-			<groupId>com.ai-republic.bms-to-inverter</groupId>
-			<artifactId>service-mqtt-client</artifactId>
-			<version>${project.version}</version>
-		</dependency>
-
-		
-		<!-- optionally add Email service -->
-		<dependency>
-			<groupId>com.ai-republic.email</groupId>
-			<artifactId>email-javamail</artifactId>
-			<version>1.0.5</version>
-		</dependency>
-...
-
-```
-
-
-#### *<ins>3. Choose your target architecture (!!! only needed if using CAN protocol !!!)</ins>*
-In the `~/bms-to-inverter/src/bms-to-inverter/protocol-can/src/main/resources/native` folder you have sub-folders for all the supported architectures. Choose your target architecture and copy the `libjavacan-core.so` file from the appropriate architecture folder and put it in your `~/bms-to-inverter/config` folder and name it `libjavacan-core.so.mine`.
-
-#### *<ins>4. Configuration</ins>*
-
-Check the `~/bms-to-inverter/config/config.properties.mine` in your config folder and configure the number of battery packs (not cells!), port assignments and optional service properties for MQTT and Email.
-
-```
-###################################################################
-###                  System specific settings                   ###
-###################################################################
-
-###################################################################
-###                       BMS settings                          ###
-###################################################################
-
-####  Configuration per BMS ('x' is incremented per BMS) ####
-# bms.x.type - can be (DALY_CAN, DALY_RS485, JK_CAN, PYLON_CAN or SEPLOS_CAN 
-# bms.x.portLocator - is the locator/device to use to communicate to the BMS, eg. can0, /dev/ttyUSB0, com3, etc.  
-# bms.x.pollIntervall - is the interval to request BMS data (in seconds)
-# bms.x.delayAfterNoBytes - is the delay after receiving no data (in ms)
-bms.0.type=DALY_CAN
-bms.0.portLocator=can0
-bms.0.pollInterval=2
-bms.0.delayAfterNoBytes=200
-
-#bms.1.type=DALY_CAN
-#bms.1.portLocator=can0
-#bms.1.pollInterval=2
-#bms.1.delayAfterNoBytes=200
-
-#bms.2.type=JK_CAN
-#bms.2.portLocator=can1
-#bms.2.pollInterval=2
-#bms.2.delayAfterNoBytes=200
-#
-#...
-
-
-###################################################################
-###                    Inverter settings                        ###
-###################################################################
-
-# The inverter type can be NONE, DEYE_CAN, GROWATT_CAN, SMA_SI_CAN, SOLARK_CAN
-inverter.type=NONE
-
-# The port name/device to use to communicate to the  inverter  
-inverter.portLocator=can1
-
-# Interval to send data to the inverter (in seconds) 
-inverter.sendInterval=1
-
-
-###################################################################
-###                 Optional services settings                  ###
-###################################################################
-
-### MQTT properties
-mqtt.locator=tcp://127.0.0.1:61616
-mqtt.topic=energystorage
-
-### Email properties
-mail.out.debug=true
-mail.out.host=smtp.gmail.com
-mail.out.port=587
-# smtp for TLS, smtps for SSL
-mail.out.type=smtp
-mail.out.username=
-mail.out.password= 
-# disable if using TLS
-mail.out.sslEnable=false
-# disable if using SSL
-mail.out.tlsEnable=true
-mail.out.defaultEmail=
-mail.recipients=
-```
-
-If you intend to use the [`webserver`](https://github.com/ai-republic/bms-to-inverter/blob/main/webserver) project to monitor your BMSes you might want to review the `~/bms-to-inverter/config/webserver.properties.mine` to define the server port and make sure that the MQTT properties match those in your `bms-to-inverter/config/config.properties.mine`.
-
-```
-# Webserver properties
-server.port=8080
-
-# MQTT properties
-mqtt.locator=tcp://localhost:61616
-mqtt.topic=energystorage
-```
-
-
-#### *<ins>5. Building the application</ins>*
-
-Once your project is configured you can simply build it using the script:
-
-```
-~/bms-to-inverter/cleanrepo.sh
-```
-
-#### *<ins>6. Start the application</ins>*
-
-Now your application is ready to go! 
-
-If ever you change any configuration in `~/bms-to-inverter/config` you will need to call the `~/bms-to-inverter/cleanrepo.sh` script again.
-
-You can start the application:
-
-```
-~/bms-to-inverter/app/startBmsToInverter.sh
-```
-
-If you want to use the webserver too, just start it with:
-
-```
-~/bms-to-inverter/app/startWebserver.sh
-```
 
 
 ----------
