@@ -13,7 +13,7 @@ This will start the configurator. You can do this on any platform that has a Jav
 Please first select the installation folder for you application, e.g. `bms-to-inverter` by clicking the _Choose_ button.
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
 
-Next choose your OS platform of the destination device, e.g. `AARCH64 `for Raspberry Pi or `X86 32bit (Unix)` for a PC running Ubuntu.
+Next choose your OS platform of the destination device, e.g. `AARCH64 `for Raspberry Pi or `X86 64bit (Unix)` for a PC running Ubuntu.
 
 
 
