@@ -15,7 +15,7 @@ Please first select the installation folder for your application, e.g. `bms-to-i
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
 
 Then choose the OS platform of the **target** device, e.g.:
-* _AARCH64_ for Raspberry Pi 2Bv1.2/3A+/3B/3B+/4B running Raspian OS 64bit
+* _AARCH64_ for Raspberry Pi 2Bv1.2/3A+/3B/3B+/4B/5 running Raspian OS 64bit
 * _X86 32bit (Unix)_ for a PC running a Linux/MacOS on Intel/AMD x86_32 bit
 * _X86 64bit (Unix)_ for a PC running a Linux/MacOS on Intel/AMD x86_64 bit
 * _ARM7_ for a Raspberry PI 2B running Raspian OS 32bit
