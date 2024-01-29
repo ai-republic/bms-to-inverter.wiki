@@ -79,7 +79,7 @@ If you like to monitor all your BMS(es) data like voltages, currents, balancing,
 
 ## Installation
 If you're just editing your configuration you only need to click the _Update Configuration_ button.<br/>
-If you're installing for the first time of want to update the application you can create a fresh installation using the current configuration by pressing the `Clean install` button. 
+If you're installing for the first time or want to update the application you can create a fresh installation using the current configuration by pressing the `Clean install` button. 
 
 ![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6083c2e8-7324-4872-aeb5-e57ff1e3c891)
 
@@ -111,7 +111,9 @@ To access the webserver, e.g. on port 8080 just type the IP of your target machi
 ----------
 
 ## Notes
-I will be doing a lot of updates to the documentation and current code and structure but if you have questions or need support feel free to contact me or raise an issue.
+If you have questions or need support feel free to contact me or raise an issue or discussion.
+If you like to support me testing the application on all different BMSes and inverters please contact me!
+Finally, if you like this project and like to support my work please consider donating by clicking the _Donate_ button on the right :)
 
 
 *I do not take any responsiblity for any damages that might occur by using this software!*
