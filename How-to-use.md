@@ -113,7 +113,5 @@ To access the webserver, e.g. on port 8080 just type the IP of your target machi
 ## Notes
 If you have questions or need support feel free to contact me or raise an issue or discussion.
 If you like to support me testing the application on all different BMSes and inverters please contact me!
-Finally, if you like this project and like to support my work please consider donating by clicking the _Donate_ button on the right :)
 
-
-*I do not take any responsiblity for any damages that might occur by using this software!*
+*Finally, if you like this project and like to support my work please consider sponsoring this project [`Sponsor`](https://github.com/sponsors/ai-republic) button on the right :)
