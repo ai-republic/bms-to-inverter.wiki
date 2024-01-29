@@ -40,8 +40,8 @@ For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, se
 
 Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
 
-The _poll interval_ configures what delay in seconds is between each reading round of BMS data.<br/>
-The _delay after no bytes received_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
+The _poll interval_ configures the delay (in seconds) between each reading round of BMS data.<br/>
+The _delay after no bytes_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
 
 If you have multiple BMSes configured on the same port using the same bus, you can just select the BMS and click the `Duplicate` button.
 
