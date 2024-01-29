@@ -21,7 +21,7 @@ Then choose the OS platform of the **target** device, e.g.:
 * _ARM7_ for a Raspberry PI 2B running Raspian OS 32bit
 * etc.
 
-**NOTE**: if you select `Windows` as your target platform you will **NOT** be able to use the CAN protocol to communicate to your BMS(es) or inverter.
+**NOTE**: if you select _Windows_ as your target platform you will **NOT** be able to use the CAN protocol to communicate to your BMS(es) or inverter.
 
 Also choose the log-level for the application. Recommended is to leave it at _info_ level for your first installation. You can change it anytime later (_debug_ if you run into problems, _warning_ or even only _error_ if everything is running smoothly).
 
