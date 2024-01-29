@@ -28,7 +28,7 @@ Click the `Add` button to add and configure a BMS. This will open the following 
 
 ![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6a3ab580-0d36-495e-8f85-8efc43db8090)
 
-Here you must select your type of BMS, e.g. Daly, JK, Pylon, Seplos with their corresponding protocol (CAN or RS485 (UART, RS232)).
+Select your type of BMS, e.g. Daly, JK, Pylon, Seplos with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
 
 Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
@@ -44,11 +44,11 @@ Use the `Edit` button to make changes to a BMS. The `Remove` button will delete 
 
 
 ### Configure inverter
-On the next tab you can configure your inverter.
+On the _Inverter_ tab you can configure your inverter.
 
 ![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/3df4b532-4091-477d-ae4f-f651b1197047)
 
-Select _NONE_ if you only want to read your BMSes values. Otherwise select your inverter brand. If your brand is not in the list but supporta the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech). (If you have problems or need an implementation of a missing inverter - just contact me!)
+Select _NONE_ if you only want to read your BMS(es) values. Otherwise select your inverter brand. If your brand is not in the list but supports the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech).<br/>(If you have problems or need an implementation of a missing inverter - just contact me!)
 
 Next enter the _port_ which the inverter is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
 
