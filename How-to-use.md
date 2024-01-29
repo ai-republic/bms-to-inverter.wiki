@@ -68,7 +68,7 @@ Use the _MQTT broker_ to provide BMS data to external MQTT clients. If you use t
 
 #### Webserver
 If you like to monitor all your BMS(es) data like voltages, currents, balancing, warnings and alarms, you can select this option. If you use the _webserver_ service, this will automatically activate the _MQTT broker_ and _MQTT producer_. In that case be sure that both MQTT settings match. 
-To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.1.100:8080`.
+
 
 ## Installation
 If you're just editing your configuration you only need to click the _Update Configuration_ button.<br/>
@@ -99,6 +99,8 @@ To re-configure or update the application call:
 ```
 ./configurator
 ```
+
+To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.1.100:8080`.
 
 ----------
 
