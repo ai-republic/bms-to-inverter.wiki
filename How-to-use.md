@@ -78,15 +78,14 @@ If you're installing for the first time of want to update the application you ca
 
 
 When you see the succesfull message you will have everything you need in your installation folder. If you need to transfer this to your target machine, e.g. like a Raspberry PI you can use something like WinSCP to copy the installation folder to your target machine.
-If you copy the files to your target machine and its a Linux system (like the PI) you might need to change the file permissions of the start scripts.
-Change into your installation folder and execute the following:
+If your installing directly on the target system you will not need to do anything, but if you copy the files from a Windows system to a Linux system (like the PI) you need to change the file permissions of the start scripts in your installation folder:
 
 ```
 chmod 777 start
 chmod 777 configurator
 ```
 
-Now you're ready to go!
+That's it - now you're ready to go!
 
 
 ### Starting the application
