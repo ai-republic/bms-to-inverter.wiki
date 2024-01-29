@@ -1,6 +1,6 @@
 ## How to use
 
-#### *<ins>1. Initialize application and configuration files</ins>*
+### Download the Configurator<
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator-0.0.1-SNAPSHOT.jar) and run the commands:
 
 ```
@@ -31,7 +31,7 @@ Click the `Add` button to add and configure a BMS. This will open the following 
 Here you must select your type of BMS, e.g. Daly, JK, Pylon, Seplos with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
 
-Next enter the port locator on which the BMS is connected, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware manufacturer.
+Next enter the _port_ which the BMS is connected, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware manufacturer.
 
 The _poll interval_ configures what delay in seconds is between each reading round of BMS data.<br/>
 The _delay after no bytes received_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
@@ -46,7 +46,9 @@ Use the `Edit` button to make changes to a BMS. The `Remove` button will delete 
 ### Configure inverter
 On the next tab you can configure your inverter.
 
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/99f1d6ad-717a-4db0-9151-31dcb6fd5721)
 
+Select _NONE_ if you only want to read your BMSes values. Otherwise select your inverter brand. If your brand is not in the list but supporta the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech). (If you have problems or need an implementation of a missing inverter - just contact me!)
 
 ----------
 
