@@ -14,7 +14,7 @@ This will start the configurator. You can do this on any platform that has a Jav
 Please first select the installation folder for your application, e.g. `bms-to-inverter` by clicking the `Choose` button.
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
 
-Then choose the OS platform of the **target** device, e.g.:
+Then choose the OS platform of the * ***target*** * device, e.g.:
 * _AARCH64_ for Raspberry Pi 2Bv1.2/3A+/3B/3B+/4B/5 or Mac M1/M2/M3 running a 64bit OS
 * _X86 32bit (Unix)_ for a Linux/MacOS system running on Intel/AMD x86_32 bit
 * _X86 64bit (Unix)_ for a Linux/MacOS system running on Intel/AMD x86_64 bit
