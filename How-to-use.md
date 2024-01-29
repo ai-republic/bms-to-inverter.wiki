@@ -4,7 +4,7 @@
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and run the commands:
 
 ```
-java -jar configurator-0.0.1-SNAPSHOT.jar
+java -jar configurator.jar
 ```
 This will start the configurator. You can do this on any platform that has a Java JDK 17+ installed. It does not necessarily need to be the target platform where you will run the bms-to-inverter application.
 
