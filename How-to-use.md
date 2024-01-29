@@ -1,7 +1,7 @@
 ## How to use
 
 ### Download the Configurator
-Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator-0.0.1-SNAPSHOT.jar) and run the commands:
+Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and run the commands:
 
 ```
 java -jar configurator-0.0.1-SNAPSHOT.jar
@@ -77,7 +77,28 @@ If you're installing for the first time of want to update the application you ca
 ![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6083c2e8-7324-4872-aeb5-e57ff1e3c891)
 
 
+When you see the succesfull message you will have everything you need in your installation folder. If you need to transfer this to your target machine, e.g. like a Raspberry PI you can use something like WinSCP to copy the installation folder to your target machine.
+If you copy the files to your target machine and its a Linux system (like the PI) you might need to change the file permissions of the start scripts.
+Change into your installation folder and execute the following:
 
+```
+chmod 777 start
+chmod 777 configurator
+```
+
+Now you're ready to go!
+
+
+### Starting the application
+You can now start the application from your installation folder by calling:
+```
+./start
+```
+
+To re-configure or update the application call:
+```
+./configurator
+```
 
 ----------
 
