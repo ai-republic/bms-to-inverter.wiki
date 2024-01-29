@@ -1,7 +1,7 @@
 ## How to use
 
 ### Download the Configurator
-Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and run the commands:
+Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and start it:
 
 ```
 java -jar configurator.jar
