@@ -14,9 +14,9 @@ This will start the configurator. You can do this on any platform that has a Jav
 Please first select the installation folder for your application, e.g. `bms-to-inverter` by clicking the `Choose` button.
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
 
-Then choose the OS platform of the target device, e.g. `AARCH64` for Raspberry Pi 4(B) running Raspian 64bit or `X86 64bit (Unix)` for a PC running Ubuntu or ARM7 for a Raspberry PI 3, etc.<br/>**NOTE**: if you select _Windows_ as your target platform you will **NOT** be able to use the CAN protocol to communicate to your BMS(es) or inverter.
+Then choose the OS platform of the target device, e.g. `AARCH64` for Raspberry Pi 2Bv1.2/3A+/3B/3B+/4B running Raspian OS 64bit or `X86 64bit (Unix)` for a PC running Ubuntu or ARM7 for a Raspberry PI 2B running Raspian OS 32bit, etc.<br/>**NOTE**: if you select `Windows` as your target platform you will **NOT** be able to use the CAN protocol to communicate to your BMS(es) or inverter.
 
-You can also choose the log-level for the application. Recommended is to leave it at _info_ level for your first installation. You can change it anytime later (_debug_ if you run into problems, _warning_ or even only _error_ if everything is running smoothly).
+Also choose the log-level for the application. Recommended is to leave it at _info_ level for your first installation. You can change it anytime later (_debug_ if you run into problems, _warning_ or even only _error_ if everything is running smoothly).
 
 
 ### BMS configuration
