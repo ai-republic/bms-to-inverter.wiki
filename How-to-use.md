@@ -1,6 +1,6 @@
 ## How to use
 
-### Download the Configurator<
+### Download the Configurator
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator-0.0.1-SNAPSHOT.jar) and run the commands:
 
 ```
@@ -9,7 +9,7 @@ java -jar configurator-0.0.1-SNAPSHOT.jar
 This will start the configurator. You can do this on any platform that has a Java JDK 17+ installed. It does not necessarily need to be the destination platform where you will run the bms-to-inverter application.
 
 ### General settings
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/fd2758e7-5652-4d34-904f-b7544817640d)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/f8d8bc04-ae4f-42fc-a71e-765d11674e0c)
 
 Please first select the installation folder for you application, e.g. `bms-to-inverter` by clicking the `Choose` button.
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
@@ -22,23 +22,23 @@ You can also choose the log-level for the application. Recommended is to leave i
 ### BMS configuration
 Next you need to configure your BMS(es) on the _BMS_ tab.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/e23c97e0-db2b-495d-b9a8-7013f3a58c52)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/56131b49-3cdd-40f0-a8b8-b1e4edf5c027)
 
 Click the `Add` button to add and configure a BMS. This will open the following BMS configuration dialog:
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/1e67ad1a-bd1e-4faf-826d-91624f33f3e6)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6a3ab580-0d36-495e-8f85-8efc43db8090)
 
 Here you must select your type of BMS, e.g. Daly, JK, Pylon, Seplos with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
 
-Next enter the _port_ which the BMS is connected, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware manufacturer.
+Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
 
 The _poll interval_ configures what delay in seconds is between each reading round of BMS data.<br/>
 The _delay after no bytes received_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
 
 If you have multiple BMSes configured on the same port using the same bus, you can just select the BMS and click the `Duplicate` button.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/669da52c-9c9b-4563-86fa-3baaac9a8322)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/b684b017-d980-48c6-b155-65f72136b25a)
 
 Use the `Edit` button to make changes to a BMS. The `Remove` button will delete the BMS from the list.
 
@@ -46,9 +46,38 @@ Use the `Edit` button to make changes to a BMS. The `Remove` button will delete 
 ### Configure inverter
 On the next tab you can configure your inverter.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/99f1d6ad-717a-4db0-9151-31dcb6fd5721)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/3df4b532-4091-477d-ae4f-f651b1197047)
 
 Select _NONE_ if you only want to read your BMSes values. Otherwise select your inverter brand. If your brand is not in the list but supporta the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech). (If you have problems or need an implementation of a missing inverter - just contact me!)
+
+Next enter the _port_ which the inverter is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
+
+The _send interval_ defines in what intervals (in seconds) the BMS data is sent to the inverter.
+
+### Configure optional services
+The _Services_ tab provides multiple optional services that you can activate.
+
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/b199765b-de02-41bc-b670-bc61e04cd339)
+
+#### Email notification
+If you like to be notified when there are alarms or warnings from you BMS, you can have them sent as email. Configure the properties according to your email provider.
+
+#### MQTT services
+Use the _MQTT producer_ to connect to external MQTT brokers, e.g. Home Assistant, etc. If you use the _webserver_ service, this will automatically be activated. In that case be sure that it matches with the _MQTT broker_ settings.<br/>
+Use the _MQTT broker_ to provide BMS data to external MQTT clients. If you use the _webserver_ service, this will automatically be activated. In that case be sure that it matches with the _MQTT producer_ settings.<br/>
+
+#### Webserver
+If you like to monitor all your BMS(es) data like voltages, currents, balancing, warnings and alarms, you can select this option. If you use the _webserver_ service, this will automatically activate the _MQTT broker_ and _MQTT producer_. In that case be sure that both MQTT settings match. 
+To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.1.100:8080`.
+
+## Installation
+If you're just editing your configuration you only need to click the _Update Configuration_ button.<br/>
+If you're installing for the first time of want to update the application you can create a fresh installation using the current configuration by pressing the `Clean install` button. 
+
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6083c2e8-7324-4872-aeb5-e57ff1e3c891)
+
+
+
 
 ----------
 
