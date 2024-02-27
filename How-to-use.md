@@ -29,23 +29,26 @@ Also choose the log-level for the application. Recommended is to leave it at _in
 ### BMS configuration
 Next you need to configure your BMS(es) on the _BMS_ tab.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/56131b49-3cdd-40f0-a8b8-b1e4edf5c027)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/a9916171-f0d1-46b2-80da-f3b8035006af)
+
+The _poll interval_ on the buttom configures the delay (in seconds) between each reading round of BMS data.<br/>
 
 Click the `Add` button to add and configure a BMS. This will open the following BMS configuration dialog:
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/6a3ab580-0d36-495e-8f85-8efc43db8090)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/e54066d6-8a83-46ab-afb7-049c52eeca67)
 
-Select your type of BMS, e.g. Daly, JK, Pylon, Seplos with their corresponding protocol (CAN or RS485 (UART, RS232)).
+Select your type of BMS, e.g. Daly, JK, Pylon, Seplos, etc. with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
+
+Assign an ID for the BMS. Usually this starts with ID 1 and increments with each additional BMS. Often the ID is also configured on the BMS hardware via a DIP switch or manufacturers software setting. If you're not sure start with ID 1.
 
 Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
 
-The _poll interval_ configures the delay (in seconds) between each reading round of BMS data.<br/>
 The _delay after no bytes_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
 
 If you have multiple BMSes configured on the same port using the same bus, you can just select the BMS and click the `Duplicate` button.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/b684b017-d980-48c6-b155-65f72136b25a)
+![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/5009b676-a23e-43ce-be55-ce4b8533842b)
 
 Use the `Edit` button to make changes to a BMS. The `Remove` button will delete the BMS from the list.
 
