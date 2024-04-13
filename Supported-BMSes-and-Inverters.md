@@ -10,7 +10,7 @@
 * SMA Sunny Island (CAN)
 * Growatt low voltage (12V/24V/48V) inverters (CAN)
 * Growatt high voltage inverters (CAN)
-* PylonTech low voltage inverters (CAN)
+* PylonTech low voltage inverters (CAN / RS485 (UART / RS232)
 * PylonTech high voltage inverters (CAN)
 * Deye inverters (CAN)
 * SolArk inverters (CAN)
