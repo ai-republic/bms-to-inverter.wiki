@@ -151,7 +151,13 @@ I'm trying to create a list of inverter models that are supported by each implem
                     <li>Sunny Island 4.0H/6.0H/8.0H</li>
                 </ul>
             </td>
-            <td></td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 4 = CAN H</li>
+                    <li>Pin 5 = CAN L</li>
+                </ul>
+            </td>
         </tr>
         <tr>
             <td>SOLARK_CAN</td>
