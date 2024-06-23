@@ -1,13 +1,89 @@
 ## Currently implemented BMS:
 * BYD BMS (CAN)
 * Daly BMS (CAN / RS485 (& UART / RS232))
-* Growatt high voltage (CAN)
 * JK BMS (CAN / RS485 (& UART / RS232))
+* JBD BMS (RS485 (& UART / RS232)) 
 * PACE BMS (CAN)
 * PylonTech low voltage BMS (CAN)
 * PylonTech high voltage BMS (CAN)
 * Seplos BMS (CAN)
 * SMA BMS (CAN)
+
+I'm trying to create a list of BMS models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
+
+<table>
+    <tbody>
+        <tr>
+            <th>Protocol</th>
+            <th>Supported BMS Models</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>BYD_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>DALY_CAN / DALY_RS485</td>
+            <td>
+                <ul>
+                    <li>Daly CAN/RS485/Serial</li>
+                    <li>Daly HV CAN/RS485/Serial</li>
+                </ul>
+            </td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 1 = CAN H</li>
+                    <li>Pin 2 = CAN L</li>
+                </ul>
+                and/or
+                <ul>
+                    <li>Pin 4 = CAN L</li>
+                    <li>Pin 5 = CAN H</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>JBD_RS485</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>JK_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>PACE_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>PYLON_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>PYLON_HV_CAN</td>
+            <td>
+                <ul>
+                    <li>PylonTech PowerCube X1/X2</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SELPLOS_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SMA_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+</table>
 
 ## Currently implemented inverters:
 * Deye inverters (CAN)
@@ -19,6 +95,70 @@
 * SolArk inverters (CAN)
 * any other inverters using the PylonTech (CAN) protocols
 
+
+I'm trying to create a list of inverter models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
+
+<table>
+    <tbody>
+        <tr>
+            <th>Protocol</th>
+            <th>Supported Inverter Models</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>DEYE_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>GROWATT_CAN</td>
+            <td>
+                <ul>
+                    <li>SPF 5000 ES</li>
+                    <li>ES 5000</li>
+                </ul>
+            </td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 4 = CAN H</li>
+                    <li>Pin 5 = CAN L</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>PYLON_CAN</td>
+            <td>
+                <ul>
+                    <li>many chinese inverters</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>PYLON_HV_CAN</td>
+            <td>
+                <ul>
+                    <li>Growatt SPH TL3 BH UP</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SMA_CAN</td>
+            <td>
+                <ul>
+                    <li>Sunny Island 4.0H/6.0H/8.0H</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SOLARK_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+</table>
 
 **NOTE:** **If your BMS or inverter is not in the list just open an issue!**<br/>
 \* need testing on real hardware - I'd be very grateful! Please contact me!
