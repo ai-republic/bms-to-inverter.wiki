@@ -35,7 +35,7 @@ The _poll interval_ on the buttom configures the delay (in seconds) between each
 
 Click the `Add` button to add and configure a BMS. This will open the following BMS configuration dialog:
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/e54066d6-8a83-46ab-afb7-049c52eeca67)
+![image](https://github.com/user-attachments/assets/a8f2f548-dd99-4cc2-9b4d-ba30768ae534)
 
 Select your type of BMS, e.g. Daly, JK, Pylon, Seplos, etc. with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
@@ -43,6 +43,8 @@ For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, se
 Assign an ID for the BMS. Usually this starts with ID 1 and increments with each additional BMS. Often the ID is also configured on the BMS hardware via a DIP switch or manufacturers software setting. If you're not sure start with ID 1.
 
 Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
+
+If your _baudrate_ differs from the default, then you can change the value to the BMS specific value.
 
 The _delay after no bytes_ can help to solve problems if the BMS is too slow to put data on the wire. So if no data was available when reading, it will wait the configured milliseconds before reading again.
 
@@ -56,11 +58,13 @@ Use the `Edit` button to make changes to a BMS. The `Remove` button will delete 
 ### Configure inverter
 On the _Inverter_ tab you can configure your inverter.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/3df4b532-4091-477d-ae4f-f651b1197047)
+![image](https://github.com/user-attachments/assets/df123af2-dd29-4377-8dff-abf956ba9635)
 
 Select _NONE_ if you only want to read your BMS(es) values. Otherwise select your inverter brand. If your brand is not in the list but supports the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech).<br/>(If you have problems or need an implementation of a missing inverter - just contact me!)
 
 Next enter the _port_ which the inverter is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
+
+If your _baudrate_ differs from the default, then you can change the value to the inverter specific value.
 
 The _send interval_ defines in what intervals (in seconds) the BMS data is sent to the inverter.
 
@@ -91,8 +95,9 @@ When you see the succesfull message you will have everything you need in your in
 If your installing directly on the target system you will not need to do anything, but if you copy the files from a Windows system to a Linux system (like the PI) you need to change the file permissions of the start scripts in your installation folder:
 
 ```
-chmod 777 start
-chmod 777 configurator
+chmod 744 start.sh
+chmod 744 startWebserver.sh
+chmod 744 configurator.sh
 ```
 
 That's it - now you're ready to go!
@@ -101,15 +106,22 @@ That's it - now you're ready to go!
 ### Starting the application
 You can now start the application from your installation folder by calling:
 ```
-./start
+./start.sh
+```
+
+To start the webserver after the application has started call:
+```
+./startWebserver.sh
 ```
 
 To re-configure or update the application call:
 ```
-./configurator
+./configurator.sh
 ```
 
-To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.1.100:8080`.
+On windows call the respective file with the _.cmd_ file ending.
+
+To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.0.1:8080`.
 
 ----------
 
