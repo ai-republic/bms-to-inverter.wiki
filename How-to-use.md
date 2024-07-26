@@ -71,7 +71,8 @@ The _send interval_ defines in what intervals (in seconds) the BMS data is sent 
 ### Configure optional services
 The _Services_ tab provides multiple optional services that you can activate.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/b199765b-de02-41bc-b670-bc61e04cd339)
+![image](https://github.com/user-attachments/assets/7345d662-8e14-43bc-8a6b-c9a88f312b26)
+
 
 #### Email notification
 If you like to be notified when there are alarms or warnings from you BMS, you can have them sent as email. Configure the properties according to your email provider.
