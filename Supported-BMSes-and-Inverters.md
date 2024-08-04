@@ -155,6 +155,15 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td></td>
         </tr>
         <tr>
+            <td>PYLON_RS485</td>
+            <td>
+                <ul>
+                    <li>many chinese inverters</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
             <td>SMA_CAN</td>
             <td>
                 <ul>
