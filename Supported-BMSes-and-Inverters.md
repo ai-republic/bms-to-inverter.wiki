@@ -4,7 +4,7 @@
 * JK BMS (CAN / RS485 (& UART / RS232))
 * JBD BMS (RS485 (& UART / RS232)) 
 * PACE BMS (CAN)
-* PylonTech low voltage BMS (CAN)
+* PylonTech low voltage BMS (CAN/ RS485 (& UART / RS232))
 * PylonTech high voltage BMS (CAN)
 * Seplos BMS (CAN)
 * SMA BMS (CAN)
