@@ -55,6 +55,11 @@ I'm trying to create a list of BMS models that are supported by each implemented
             <td></td>
         </tr>
         <tr>
+            <td>JK_RS485</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td>PACE_CAN</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
