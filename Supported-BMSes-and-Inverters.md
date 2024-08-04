@@ -1,4 +1,4 @@
-## Currently implemented BMS:
+## Currently implemented BMS protocols:
 * BYD BMS (CAN)
 * Daly BMS (CAN / RS485 (& UART / RS232))
 * JK BMS (CAN / RS485 (& UART / RS232))
@@ -95,7 +95,7 @@ I'm trying to create a list of BMS models that are supported by each implemented
         </tr>
 </table>
 
-## Currently implemented inverters:
+## Currently implemented inverter protocols:
 * Deye inverters (CAN)
 * Growatt low voltage (12V/24V/48V) inverters (CAN)
 * Growatt high voltage inverters (CAN)
