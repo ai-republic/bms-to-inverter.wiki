@@ -6,8 +6,10 @@
 * PACE BMS (CAN)
 * PylonTech low voltage BMS (CAN / RS485 (& UART / RS232))
 * PylonTech high voltage BMS (CAN)
+* Samsung BMS (CAN)
 * Seplos BMS (CAN)
 * SMA BMS (CAN)
+* Vertiv BMS (CAN)
 
 I'm trying to create a list of BMS models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
 
@@ -82,6 +84,11 @@ I'm trying to create a list of BMS models that are supported by each implemented
                 </ul>
             </td>
             <td></td>
+        </tr>
+        <tr>
+            <td>SAMSUNG_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td>Supports also the Vertiv BMS</td>
         </tr>
         <tr>
             <td>SELPLOS_CAN</td>
