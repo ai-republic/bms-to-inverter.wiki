@@ -8,8 +8,10 @@ java -jar configurator.jar
 ```
 This will start the configurator. You can do this on any platform that has a Java JDK 17+ installed. It does not necessarily need to be the target platform where you will run the bms-to-inverter application.
 
+
+
 ### General settings
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/f8d8bc04-ae4f-42fc-a71e-765d11674e0c)
+![image](https://github.com/user-attachments/assets/9cdd8a04-c033-4e2f-8930-ee6543f6a46b)
 
 Please first select the installation folder for your application, e.g. `bms-to-inverter` by clicking the `Choose` button.
 If necessary create a folder where the application is to be installed. You can also choose an existing installation folder if you just want to update your configuration or installation.
@@ -26,16 +28,17 @@ Then choose the OS platform of the * ***target*** * device, e.g.:
 Also choose the log-level for the application. Recommended is to leave it at _info_ level for your first installation. You can change it anytime later (_debug_ if you run into problems, _warning_ or even only _error_ if everything is running smoothly).
 
 
+
 ### BMS configuration
 Next you need to configure your BMS(es) on the _BMS_ tab.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/a9916171-f0d1-46b2-80da-f3b8035006af)
+![image](https://github.com/user-attachments/assets/25c511a7-f9ec-47f0-980e-7fdb1fa627c3)
 
 The _poll interval_ on the buttom configures the delay (in seconds) between each reading round of BMS data.<br/>
 
 Click the `Add` button to add and configure a BMS. This will open the following BMS configuration dialog:
 
-![image](https://github.com/user-attachments/assets/a8f2f548-dd99-4cc2-9b4d-ba30768ae534)
+![image](https://github.com/user-attachments/assets/c09c30a8-b2c3-43c3-ba11-3c5c0000b1e7)
 
 Select your type of BMS, e.g. Daly, JK, Pylon, Seplos, etc. with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
@@ -50,9 +53,10 @@ The _delay after no bytes_ can help to solve problems if the BMS is too slow to 
 
 If you have multiple BMSes configured on the same port using the same bus, you can just select the BMS and click the `Duplicate` button.
 
-![image](https://github.com/ai-republic/bms-to-inverter/assets/53671587/5009b676-a23e-43ce-be55-ce4b8533842b)
+![image](https://github.com/user-attachments/assets/2b36699c-9cab-4c88-b9c7-4b2156fe161e)
 
-Use the `Edit` button to make changes to a BMS. The `Remove` button will delete the BMS from the list.
+Use the `Edit` button or double click to make changes to a BMS. The `Remove` button will delete the BMS from the list.
+
 
 
 ### Configure inverter
@@ -60,13 +64,33 @@ On the _Inverter_ tab you can configure your inverter.
 
 ![image](https://github.com/user-attachments/assets/df123af2-dd29-4377-8dff-abf956ba9635)
 
-Select _NONE_ if you only want to read your BMS(es) values. Otherwise select your inverter brand. If your brand is not in the list but supports the PlyonTech CAN protocol you can try the _SOLARK_CAN_ (PylonTech).<br/>(If you have problems or need an implementation of a missing inverter - just contact me!)
+Select _NONE_ if you only want to read your BMS(es) values. Otherwise select your inverter brand. If your brand is not in the list but supports the PlyonTech CAN protocol you can try the _PYLON_CAN_ (PylonTech).<br/>(If you have problems or need an implementation of a missing Bms or inverter - just contact me!)
 
 Next enter the _port_ which the inverter is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
 
 If your _baudrate_ differs from the default, then you can change the value to the inverter specific value.
 
 The _send interval_ defines in what intervals (in seconds) the BMS data is sent to the inverter.
+
+
+
+### Configure optional BMS or inverter plugins
+The plugins tab provides configuration of optional plugins you might want to use to manipulate the BMS data or inverter data.
+
+![image](https://github.com/user-attachments/assets/a993963f-d060-4f97-bf23-38d3aad413b3)
+
+Currently there are only 2 inverter plugins available:
+1. _PresetBatteryPackDataPlugin_ will check if a SOC has already been read from the BMS. If not it will set the preset values which can be configured when adding or editing the plugin:
+
+![image](https://github.com/user-attachments/assets/e4c36f49-05a2-4d47-aee5-4cdad8ee1b70)
+
+2. _SimulatedBatteryPackPlugin_ can be used in combination with the BMS binding _NONE_ (the dummy BMS) to test the inverter binding communication.<br>
+**IMPORTANT**: If you use the dummy BMS (_NONE_) binding together with the inverter plugin _SimulatedBatteryPackPlugin_ you **MUST (!!!!!!!!!!) disconnect any _load_ and _PV DC input_** to prevent possible damage as the inverter will try charging/discharging!!!
+Some basic battery data values can be set when adding or editing the plugin:
+
+![image](https://github.com/user-attachments/assets/c2485b1c-a1b2-400a-a9b9-ba56a83437bb)
+
+
 
 ### Configure optional services
 The _Services_ tab provides multiple optional services that you can activate.
