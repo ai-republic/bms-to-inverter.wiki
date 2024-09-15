@@ -95,18 +95,20 @@ Some basic battery data values can be set when adding or editing the plugin:
 ### Configure optional services
 The _Services_ tab provides multiple optional services that you can activate.
 
-![image](https://github.com/user-attachments/assets/7345d662-8e14-43bc-8a6b-c9a88f312b26)
+![image](https://github.com/user-attachments/assets/d11202f2-74ee-427d-bdd5-ea48de10e31f)
 
 
 #### Email notification
 If you like to be notified when there are alarms or warnings from you BMS, you can have them sent as email. Configure the properties according to your email provider.
 
-#### MQTT services
-Use the _MQTT producer_ to connect to external MQTT brokers, e.g. Home Assistant, etc. If you use the _webserver_ service, this will automatically be activated. In that case be sure that it matches with the _MQTT broker_ settings.<br/>
-Use the _MQTT broker_ to provide BMS data to external MQTT clients. If you use the _webserver_ service, this will automatically be activated. In that case be sure that it matches with the _MQTT producer_ settings.<br/>
+#### MQTT producer
+Use the _MQTT producer_ to connect to external MQTT brokers, e.g. Home Assistant, Mosquitto, etc. to send BMS data.
+
+#### MQTT producer
+Use the _MQTT broker_ to provide BMS data to external MQTT clients so that they can connect to the topic and receive BMS data.
 
 #### Webserver
-If you like to monitor all your BMS(es) data like voltages, currents, balancing, warnings and alarms, you can select this option. If you use the _webserver_ service, this will automatically activate the _MQTT broker_ and _MQTT producer_. In that case be sure that both MQTT settings match. 
+If you like to monitor all your BMS(es) data like voltages, currents, balancing, warnings and alarms, you can select this option. If you use the _webserver_ service you can specify which ports the HTTP and HTTPS will run on set a username and password for the login. You can then connect to the webserver like `http://<my_ip>:<http_port>` or `https://<my_ip>:<https_port>`, e.g. https://localhost:8080. The http connector will automatically be forwarded to the https connector.
 
 
 ## Installation
@@ -121,7 +123,6 @@ If your installing directly on the target system you will not need to do anythin
 
 ```
 chmod 744 start.sh
-chmod 744 startWebserver.sh
 chmod 744 configurator.sh
 ```
 
@@ -134,11 +135,6 @@ You can now start the application from your installation folder by calling:
 ./start.sh
 ```
 
-To start the webserver after the application has started call:
-```
-./startWebserver.sh
-```
-
 To re-configure or update the application call:
 ```
 ./configurator.sh
@@ -146,12 +142,10 @@ To re-configure or update the application call:
 
 On windows call the respective file with the _.cmd_ file ending.
 
-To access the webserver, e.g. on port 8080 just type the IP of your target machine into your browser like similar: `192.168.0.1:8080`.
-
 ----------
 
 ## Notes
 If you have questions or need support feel free to contact me or raise an issue or discussion.
 If you like to support me testing the application on all different BMSes and inverters please contact me!
 
-_**--> Finally, if you like this project and like to support my work please consider sponsoring this project [`Sponsor`](https://github.com/sponsors/ai-republic) button on the right :)**_
+_**========>>>>>>> Finally, if you like this project and like to support my work please consider sponsoring this project [`Sponsor`](https://github.com/sponsors/ai-republic) button on the right :)**_
