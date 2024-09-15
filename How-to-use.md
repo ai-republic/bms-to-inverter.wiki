@@ -79,10 +79,12 @@ The plugins tab provides configuration of optional plugins you might want to use
 
 ![image](https://github.com/user-attachments/assets/a993963f-d060-4f97-bf23-38d3aad413b3)
 
-Currently there are only 2 inverter plugins available:
-1. _PresetBatteryPackDataPlugin_ will check if a SOC has already been read from the BMS. If not it will set the preset values which can be configured when adding or editing the plugin:
+Currently these 2 plugins (for inverters) available:
+1. _PresetBatteryPackDataPlugin_ will check if a SOC has already been read from the BMS. If not, it will set the preset values which can be configured when adding or editing the plugin:
 
 ![image](https://github.com/user-attachments/assets/e4c36f49-05a2-4d47-aee5-4cdad8ee1b70)
+
+Use this if the inverter reports errors upon starting the application to deliver data until the BMS binding has read real data.
 
 2. _SimulatedBatteryPackPlugin_ can be used in combination with the BMS binding _NONE_ (the dummy BMS) to test the inverter binding communication.<br>
 **IMPORTANT**: If you use the dummy BMS (_NONE_) binding together with the inverter plugin _SimulatedBatteryPackPlugin_ you **MUST (!!!!!!!!!!) disconnect any _load_ and _PV DC input_** to prevent possible damage as the inverter will try charging/discharging!!!
