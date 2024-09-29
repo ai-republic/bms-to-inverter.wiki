@@ -4,7 +4,8 @@
 This project explicitly supports Java 8 because its the latest version with 32-bit JDK 8 support that many microcontrollers support.
 If you're using a Raspberry PI 3B, 4B or above I recommend to use a 64-bit Java JDK and 64-bit operating system like Raspian OS or Ubuntu.
 
-* JDK 8 or above (see https://jdk.java.net/)
+* JDK 8 or above (see https://jdk.java.net/) (JDK 8 is only recommended for 32-bit microcontroller otherwise JDK 21+ is recommended) 
+* A PC or microcontroller running a Linux derivate like Raspian OS or Ubuntu (CAN/RS485/ModBus/Serial) or Windows (RS485/Modbus/Serial)
 
 ### Download the Configurator
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and start it:
