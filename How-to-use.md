@@ -6,6 +6,7 @@ If you're using a Raspberry PI 3B, 4B or above I recommend to use a 64-bit Java 
 
 * JDK 8 or above (see https://jdk.java.net/) (JDK 8 is only recommended for 32-bit microcontroller otherwise JDK 21+ is recommended) 
 * A PC or microcontroller running a Linux derivate like Raspian OS or Ubuntu (CAN/RS485/ModBus/Serial) or Windows (RS485/Modbus/Serial)
+* Communication adapters to use CAN, RS485, Modbus or Serial depending on your battery management system (BMS) and/or inverter
 
 ### Download the Configurator
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and start it:
