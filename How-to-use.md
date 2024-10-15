@@ -91,7 +91,7 @@ The plugins tab provides configuration of optional plugins you might want to use
 
 ![image](https://github.com/user-attachments/assets/a993963f-d060-4f97-bf23-38d3aad413b3)
 
-Currently these 2 plugins (for inverters) available:
+Currently these 3 plugins (for inverters) available:
 1. _PresetBatteryPackDataPlugin_ will check if a SOC has already been read from the BMS. If not, it will set the preset values which can be configured when adding or editing the plugin:
 
 ![image](https://github.com/user-attachments/assets/e4c36f49-05a2-4d47-aee5-4cdad8ee1b70)
