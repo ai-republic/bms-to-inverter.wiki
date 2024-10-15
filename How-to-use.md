@@ -5,7 +5,7 @@ This project explicitly supports Java 8 because its the latest version with 32-b
 If you're using a Raspberry PI 3B, 4B or above I recommend to use a 64-bit Java JDK and 64-bit operating system like Raspian OS or Ubuntu.
 
 * JDK 8 or above (see https://jdk.java.net/) (JDK 8 is only recommended for 32-bit microcontroller otherwise JDK 21+ is recommended) 
-* A PC or microcontroller running a Linux derivate like Raspian OS or Ubuntu (CAN/RS485/ModBus/Serial) or Windows (RS485/Modbus/Serial)
+* A PC or microcontroller running a Linux derivate like Raspian OS or Ubuntu (for CAN/RS485/ModBus/Serial support) or Windows (for only RS485/Modbus/Serial support)
 * Communication adapters to use CAN, RS485, Modbus or Serial depending on your battery management system (BMS) and/or inverter
 
 **NOTE**: USB CAN adapters have been found to not function well with the application unless they create a proper CAN device and not just a ttyUSB device. Recommended are CAN hats like the Waveshare RS485-CAN or Waveshare 2CH-CAN hats.
