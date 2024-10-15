@@ -8,6 +8,8 @@ If you're using a Raspberry PI 3B, 4B or above I recommend to use a 64-bit Java 
 * A PC or microcontroller running a Linux derivate like Raspian OS or Ubuntu (CAN/RS485/ModBus/Serial) or Windows (RS485/Modbus/Serial)
 * Communication adapters to use CAN, RS485, Modbus or Serial depending on your battery management system (BMS) and/or inverter
 
+**NOTE**: USB CAN adapters have been found to not function well with the application unless they create a proper CAN device and not just a ttyUSB device. Recommended are CAN hats like the Waveshare RS485-CAN or Waveshare 2CH-CAN hats.
+
 ### Download the Configurator
 Download the [`Configurator application`](https://github.com/ai-republic/bms-to-inverter/blob/main/configurator/current/configurator.jar) and start it:
 
@@ -99,6 +101,10 @@ Use this if the inverter reports errors upon starting the application to deliver
 Some basic battery data values can be set when adding or editing the plugin:
 
 ![image](https://github.com/user-attachments/assets/c2485b1c-a1b2-400a-a9b9-ba56a83437bb)
+
+3. _ManipulateBatterPackDataPlugin_ can be used to manipulate the data that is acquired from the BMS to adjust core values like max-/minimum voltage limits, max-/minimum dis-/charge currents, etc.
+
+![image](https://github.com/user-attachments/assets/71653872-b2aa-4b1b-881c-b518a75fd8b0)
 
 
 
