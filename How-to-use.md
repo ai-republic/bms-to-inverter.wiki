@@ -53,6 +53,8 @@ Click the `Add` button to add and configure a BMS. This will open the following 
 Select your type of BMS, e.g. Daly, JK, Pylon, Seplos, etc. with their corresponding protocol (CAN or RS485 (UART, RS232)).
 For example, select _DALY_CAN_ if you have a Daly BMS using the CAN protocol, select _DALY_RS485_ if you have a Daly BMS using the RS485, UART or RS232 protocol.
 
+You can also select _NONE_ as BMS, i.e. if you want to simulate a BMS using the _SimulatedBatteryPackPlugin_. Please read the usage of the plugin carefully!
+
 Assign an ID for the BMS. Usually this starts with ID 1 and increments with each additional BMS. Often the ID is also configured on the BMS hardware via a DIP switch or manufacturers software setting. If you're not sure start with ID 1.
 
 Next enter the _port_ which the BMS is connected to, e.g. /dev/ttyUSB0, can0, com3, or similar. Please check the manual of your CAN or RS485 hardware module manufacturer.
