@@ -101,6 +101,16 @@ I'm trying to create a list of BMS models that are supported by each implemented
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
         </tr>
+        <tr>
+            <td>TIANPOWER_MODBUS</td>
+            <td>TP-BMS48100-LT-06 (used in YouSolar 51.2V server-rack battery)</td>
+            <td>
+               <ul>
+                    <li>Pin 2 = RS485A</li>
+                    <li>Pin 3 = RS485B</li>
+                </ul>
+            </td>
+        </tr>
 </table>
 
 ## Currently implemented inverter protocols:
@@ -167,7 +177,8 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td>PYLON_RS485</td>
             <td>
                 <ul>
-                    <li>many chinese inverters</li>
+                    <li>Growatt SPF 3000 ES (setting 36 set to L52)</li>
+                    <li>+ many chinese inverters</li>
                 </ul>
             </td>
             <td></td>
