@@ -13,6 +13,8 @@
 * SMA BMS (CAN)
 * Vertiv BMS (CAN)
 
+*NOTE*: If your BMS is not listed, it doesn't mean its not supported. Many BMS support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
+
 I'm trying to create a list of BMS models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
 
 <table>
@@ -135,6 +137,7 @@ I'm trying to create a list of BMS models that are supported by each implemented
 * SolArk inverters (CAN)
 * any other inverters using the PylonTech (CAN) protocols
 
+*NOTE*: If your inverter is not listed, it doesn't mean its not supported. Many inverters support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
 
 I'm trying to create a list of inverter models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
 
