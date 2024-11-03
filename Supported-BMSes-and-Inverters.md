@@ -4,6 +4,7 @@
 * Huawei BMS (Modbus)
 * JBD BMS (RS485 (& UART / RS232)) 
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
+* LIA BMS (CAN)
 * PACE BMS (CAN)
 * PylonTech low voltage BMS (CAN / RS485 (& UART / RS232) / ModBus)
 * PylonTech high voltage BMS (CAN)
@@ -61,6 +62,16 @@ I'm trying to create a list of BMS models that are supported by each implemented
             <td>JK_RS485</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
+        </tr>
+        <tr>
+            <td>LIA_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td>
+               <ul>
+                    <li>Pin 6 = CAN_H</li>
+                    <li>Pin 7 = CAN_L</li>
+                </ul>
+            </td>
         </tr>
         <tr>
             <td>PACE_CAN</td>
