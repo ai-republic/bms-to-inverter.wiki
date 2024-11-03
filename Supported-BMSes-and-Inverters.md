@@ -68,8 +68,8 @@ I'm trying to create a list of BMS models that are supported by each implemented
             <td>(Please help provide info/test supported Models)</td>
             <td>
                <ul>
-                    <li>Pin 6 = CAN_H</li>
-                    <li>Pin 7 = CAN_L</li>
+                    <li>Pin 6 = CAN H</li>
+                    <li>Pin 7 = CAN L</li>
                 </ul>
             </td>
         </tr>
