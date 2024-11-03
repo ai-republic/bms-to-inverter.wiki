@@ -169,6 +169,11 @@ I'm trying to create a list of inverter models that are supported by each implem
             </td>
         </tr>
         <tr>
+            <td>HUAWEI_MODBUS</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td>PYLON_CAN</td>
             <td>
                 <ul>
