@@ -135,7 +135,6 @@ I'm trying to create a list of BMS models that are supported by each implemented
 * PylonTech high voltage inverters (CAN)
 * SMA Sunny Island (CAN)
 * SolArk inverters (CAN)
-* any other inverters using the PylonTech (CAN) protocols
 
 *NOTE*: If your inverter is not listed, it doesn't mean its not supported. Many inverters support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
 
