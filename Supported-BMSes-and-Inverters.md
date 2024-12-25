@@ -5,12 +5,15 @@
 * JBD BMS (RS485 (& UART / RS232)) 
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
 * LIA BMS (CAN)
+* Narada BMS (ModBus)
 * PACE BMS (CAN)
 * PylonTech low voltage BMS (CAN / RS485 (& UART / RS232) / ModBus)
 * PylonTech high voltage BMS (CAN)
+* SacredSun BMS (RS485)
 * Samsung BMS (CAN)
 * Seplos BMS (CAN)
 * SMA BMS (CAN)
+* Tian BMS (ModBus)
 * Vertiv BMS (CAN)
 
 *NOTE*: If your BMS is not listed, it doesn't mean its not supported. Many BMS support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
@@ -76,6 +79,11 @@ I'm trying to create a list of BMS models that are supported by each implemented
             </td>
         </tr>
         <tr>
+            <td>NARADA_MODBUS</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td>PACE_CAN</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
@@ -97,6 +105,11 @@ I'm trying to create a list of BMS models that are supported by each implemented
                     <li>PylonTech PowerCube X1/X2</li>
                 </ul>
             </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SACREDSUN_RS485</td>
+            <td>(Please help provide info/test supported Models)</td>
             <td></td>
         </tr>
         <tr>
@@ -128,6 +141,7 @@ I'm trying to create a list of BMS models that are supported by each implemented
 
 ## Currently implemented inverter protocols:
 * Deye inverters (CAN)
+* Goodwe HV (CAN)
 * Growatt low voltage (12V/24V/48V) inverters (CAN / ModBus)
 * Growatt high voltage inverters (CAN)
 * Huawei inverters (Modbus)
@@ -135,6 +149,7 @@ I'm trying to create a list of BMS models that are supported by each implemented
 * PylonTech high voltage inverters (CAN)
 * SMA Sunny Island (CAN)
 * SolArk inverters (CAN)
+* Solis inverters (CAN)
 
 *NOTE*: If your inverter is not listed, it doesn't mean its not supported. Many inverters support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
 
