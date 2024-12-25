@@ -184,12 +184,27 @@ I'm trying to create a list of inverter models that are supported by each implem
             </td>
         </tr>
         <tr>
+            <td>GROWATT_MODBUS</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td>
+            </td>
+        </tr>
+        <tr>
             <td>HUAWEI_MODBUS</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
         </tr>
         <tr>
             <td>PYLON_CAN</td>
+            <td>
+                <ul>
+                    <li>many chinese inverters</li>
+                </ul>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>PYLON_RS485</td>
             <td>
                 <ul>
                     <li>many chinese inverters</li>
@@ -233,6 +248,11 @@ I'm trying to create a list of inverter models that are supported by each implem
         </tr>
         <tr>
             <td>SOLARK_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SOLIS_HV_CAN</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
         </tr>
