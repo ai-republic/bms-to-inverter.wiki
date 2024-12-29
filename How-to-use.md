@@ -160,6 +160,51 @@ To re-configure or update the application call:
 
 On windows call the respective file with the _.cmd_ file ending.
 
+
+## Starting the application at boot time
+You might want to consider to start the BMS-to-Inverter application automatically when your PI boots up.
+The following steps assume you have a 2CH-CAN-HAT and installed the application as user _pi_ in the `/home/pi/bms-to-inverter` folder.
+To achive this do the following steps:
+
+1. Create a bash script file (e.g. `/home/pi/startcan.sh`) that will pull up your interfaces (CAN or RS485), e.g. for 2CH-CAN-HAT:
+
+```
+#!/usr/bin/env bash
+sudo ip link set down can0
+sudo ip link set down can1
+sudo ip link set can0 type can bitrate 500000 restart-ms 100 fd off
+sudo ip link set can1 type can bitrate 500000 restart-ms 100 fd off
+sudo ifconfig can0 txqueuelen 65536
+sudo ifconfig can1 txqueuelen 65536
+sudo ip link set up can0
+sudo ip link set up can1
+```
+
+2. Give the proper permissions to the file:
+
+```
+sudo chmod 755 /home/pi/startcan.sh
+```
+
+3. Open the `rc.local` file to add a crontab entry
+
+```
+sudo nano /etc/rc.local
+```
+
+4. Add the following two calls at the end of the `rc.local` file but **before** the `exit 0`:
+
+```
+cd /home/pi/bms-to-inverter
+/home/pi/startcan.sh
+/home/pi/bms-to-inverter/start.sh &
+```
+
+5. Save and exit _nano_ with `Ctrl+X` and confirm saving with `Y` and reboot. 
+
+That's all and the application should now be running (check the logs or the webapp).
+
+
 ----------
 
 ## Notes
