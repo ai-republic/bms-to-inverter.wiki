@@ -186,7 +186,7 @@ sudo ip link set up can1
 sudo chmod 755 /home/pi/startcan.sh
 ```
 
-3. Open the `rc.local` file to add a crontab entry
+3. Open the `rc.local` file to add the calls to start the application
 
 ```
 sudo nano /etc/rc.local
