@@ -1,6 +1,8 @@
 ## Currently implemented BMS protocols:
 * BYD BMS (CAN)
 * Daly BMS (CAN / RS485 (& UART / RS232))
+* Growatt BMS (CAN)
+* Growatt HV (CAN)
 * Huawei BMS (Modbus)
 * JBD BMS (RS485 (& UART / RS232)) 
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
@@ -50,6 +52,36 @@ I'm trying to create a list of BMS models that are supported by each implemented
                 <ul>
                     <li>Pin 4 = CAN L</li>
                     <li>Pin 5 = CAN H</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>GROWATT_CAN</td>
+            <td>
+                <ul>
+                </ul>
+            </td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 4 = CAN H</li>
+                    <li>Pin 5 = CAN L</li>
+                    <li>Pin 2 = GND</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>GROWATT_HV_CAN</td>
+            <td>
+                <ul>
+                </ul>
+            </td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 4 = CAN H</li>
+                    <li>Pin 5 = CAN L</li>
+                    <li>Pin 2 = GND</li>
                 </ul>
             </td>
         </tr>
@@ -180,6 +212,22 @@ I'm trying to create a list of inverter models that are supported by each implem
                 <ul>
                     <li>Pin 4 = CAN H</li>
                     <li>Pin 5 = CAN L</li>
+                    <li>Pin 2 = GND</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>GROWATT_HV_CAN</td>
+            <td>
+                <ul>
+                </ul>
+            </td>
+            <td>
+                CAN RJ45 Pins:
+                <ul>
+                    <li>Pin 4 = CAN H</li>
+                    <li>Pin 5 = CAN L</li>
+                    <li>Pin 2 = GND</li>
                 </ul>
             </td>
         </tr>
