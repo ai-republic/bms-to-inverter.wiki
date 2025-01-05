@@ -18,7 +18,7 @@
 * Tian BMS (ModBus)
 * Vertiv BMS (CAN)
 
-*NOTE*: If your BMS is not listed, it doesn't mean its not supported. Many BMS support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
+*_**NOTE**_*: If your BMS is not listed, it doesn't mean its not supported. Many BMS support different protocols. And in the worst case just open an issue and provide the protocol then I can implement a binding.
 
 I'm trying to create a list of BMS models that are supported by each implemented protocol binding and would greatly appreciate any help to fill this list!
 
@@ -220,6 +220,7 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td>GROWATT_HV_CAN</td>
             <td>
                 <ul>
+                    <li>SPH Series<li>
                 </ul>
             </td>
             <td>
