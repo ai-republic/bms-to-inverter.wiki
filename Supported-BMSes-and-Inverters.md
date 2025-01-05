@@ -2,7 +2,7 @@
 * BYD BMS (CAN)
 * Daly BMS (CAN / RS485 (& UART / RS232))
 * Growatt BMS (CAN)
-* Growatt HV (CAN)
+* Growatt HV BMS (CAN)
 * Huawei BMS (Modbus)
 * JBD BMS (RS485 (& UART / RS232)) 
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
@@ -173,13 +173,13 @@ I'm trying to create a list of BMS models that are supported by each implemented
 
 ## Currently implemented inverter protocols:
 * Deye inverters (CAN)
-* Goodwe HV (CAN)
-* Growatt low voltage (12V/24V/48V) inverters (CAN / ModBus)
+* Goodwe HV inverters (CAN)
+* Growatt low voltage inverters (12V/24V/48V) inverters (CAN / ModBus)
 * Growatt high voltage inverters (CAN)
 * Huawei inverters (Modbus)
 * PylonTech low voltage inverters (CAN / RS485 (UART / RS232)
 * PylonTech high voltage inverters (CAN)
-* SMA Sunny Island (CAN)
+* SMA Sunny Island inverters (CAN)
 * SolArk inverters (CAN)
 * Solis inverters (CAN)
 
