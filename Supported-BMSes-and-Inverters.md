@@ -200,6 +200,11 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td></td>
         </tr>
         <tr>
+            <td>GOODWE_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td>GROWATT_CAN</td>
             <td>
                 <ul>
@@ -308,5 +313,5 @@ I'm trying to create a list of inverter models that are supported by each implem
         </tr>
 </table>
 
-**NOTE:** **If your BMS or inverter is not in the list just open an issue!**<br/>
+**_**NOTE:**_** **If your BMS or inverter is not in the list just open an issue!**<br/>
 \* need testing on real hardware - I'd be very grateful! Please contact me!
