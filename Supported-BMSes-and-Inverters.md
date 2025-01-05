@@ -284,7 +284,8 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td>SMA_CAN</td>
             <td>
                 <ul>
-                    <li>Sunny Island 4.0H/6.0H/8.0H</li>
+                    <li>Sunny Island 4.0H / 6.0H / 8.0H</li>
+                    <li>Sunny Island 4548-US / 6048-US</li>
                 </ul>
             </td>
             <td>
