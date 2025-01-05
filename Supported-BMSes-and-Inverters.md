@@ -220,7 +220,7 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td>GROWATT_HV_CAN</td>
             <td>
                 <ul>
-                    <li>SPH Series<li>
+                    <li>SPH Series</li>
                 </ul>
             </td>
             <td>
