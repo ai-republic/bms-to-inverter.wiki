@@ -6,6 +6,7 @@
 * Huawei BMS (Modbus)
 * JBD BMS (RS485 (& UART / RS232)) 
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
+* Megarevo BMS (CAN)
 * LIA BMS (CAN)
 * Narada BMS (ModBus)
 * PACE BMS (CAN)
