@@ -112,6 +112,14 @@ I'm trying to create a list of BMS models that are supported by each implemented
             </td>
         </tr>
         <tr>
+            <td>MEGAREVO_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td>
+               <ul>
+                </ul>
+            </td>
+        </tr>
+        <tr>
             <td>NARADA_MODBUS</td>
             <td>(Please help provide info/test supported Models)</td>
             <td></td>
