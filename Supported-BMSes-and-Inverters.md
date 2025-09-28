@@ -8,6 +8,7 @@
 * JK BMS (CAN / RS485 (& UART / RS232) / ModBus)
 * Megarevo BMS (CAN)
 * LIA BMS (CAN)
+* Luxpower (CAN)
 * Narada BMS (ModBus)
 * PACE BMS (CAN)
 * PylonTech low voltage BMS (CAN / RS485 (& UART / RS232) / ModBus)
@@ -112,6 +113,12 @@ I'm trying to create a list of BMS models that are supported by each implemented
             </td>
         </tr>
         <tr>
+            <td>LUXPOWER_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td>
+            </td>
+        </tr>
+        <tr>
             <td>MEGAREVO_CAN</td>
             <td>(Please help provide info/test supported Models)</td>
             <td>
@@ -186,6 +193,7 @@ I'm trying to create a list of BMS models that are supported by each implemented
 * Growatt low voltage inverters (12V/24V/48V) inverters (CAN / ModBus)
 * Growatt high voltage inverters (CAN)
 * Huawei inverters (Modbus)
+* Luxpower (CAN)
 * PylonTech low voltage inverters (CAN / RS485 (UART / RS232)
 * PylonTech high voltage inverters (CAN)
 * SMA Sunny Island inverters (CAN)
@@ -206,7 +214,15 @@ I'm trying to create a list of inverter models that are supported by each implem
         <tr>
             <td>DEYE_CAN</td>
             <td>(Please help provide info/test supported Models)</td>
-            <td></td>
+            <td>pinout for BMS RS485 / CAN are as follows :
+PIN 1 - RS485 B
+PIN 2 - RS485 A
+PIN4 - CAN HIGH
+PIN5 - CAN LOW
+PIN6 - GND Ground
+PIN7 - RS485 A
+PIN8 - RS485 B
+<img width="1474" height="737" alt="494793818-09355921-5b9d-49b6-ada8-f8d8cc67f149" src="https://github.com/user-attachments/assets/edbca4d3-bdd4-432f-8eaa-ae80cc68cadd" /></td>
         </tr>
         <tr>
             <td>GOODWE_CAN</td>
@@ -258,41 +274,43 @@ I'm trying to create a list of inverter models that are supported by each implem
             <td></td>
         </tr>
         <tr>
+            <td>LUXPOWER_CAN</td>
+            <td>(Please help provide info/test supported Models)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td>PYLON_CAN</td>
             <td>
                 <ul>
-                    <li>many chinese inverters</li>
-                </ul>
-            </td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>PYLON_RS485</td>
-            <td>
-                <ul>
-                    <li>many chinese inverters</li>
-                </ul>
-            </td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>PYLON_HV_CAN</td>
-            <td>
-                <ul>
                     <li>Growatt SPH TL3 BH UP</li>
+                    <li>many chinese inverters</li>
                 </ul>
             </td>
-            <td></td>
+            <td>PINS 1-3 MUST BE NULL - NOT CONNECTED
+PIN4 - CAN H
+PIN5 - CAN L
+PIN6 - GND
+PIN7 - RS485 A
+PIN8 - RS485 B.
+<img width="1395" height="640" alt="494793776-7c4e1eab-615f-4940-ac03-6367db5eaa0b" src="https://github.com/user-attachments/assets/8d0249b0-6565-4740-bce7-ea075b2df38f" />
+            </td>
         </tr>
         <tr>
             <td>PYLON_RS485</td>
             <td>
                 <ul>
                     <li>Growatt SPF 3000 ES (setting 36 set to L52)</li>
-                    <li>+ many chinese inverters</li>
+                    <li>many chinese inverters</li>
                 </ul>
             </td>
-            <td></td>
+            <td>PINS 1-3 MUST BE NULL - NOT CONNECTED
+PIN4 - CAN H
+PIN5 - CAN L
+PIN6 - GND
+PIN7 - RS485 A
+PIN8 - RS485 B.
+<img width="1395" height="640" alt="494793776-7c4e1eab-615f-4940-ac03-6367db5eaa0b" src="https://github.com/user-attachments/assets/f30c668f-7471-4919-8919-6bdaac3b9e38" />
+            </td>
         </tr>
         <tr>
             <td>SMA_CAN</td>
